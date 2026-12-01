@@ -1,0 +1,12 @@
+# Puzzle inputs: Advent of Code asks that these not be redistributed
+input*.txt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / secrets
+.DS_Store
+.env
